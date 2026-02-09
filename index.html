@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KINGS LUXURY WEARABLES — Royal-grade watches and accessories. Minimal. Powerful. Built for presence." />
+  <title>KINGS LUXURY WEARABLES</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .lux-font { font-family: 'Playfair Display', serif; }
+    .hero-bg { animation: slowZoom 18s ease-in-out infinite alternate; }
+    @keyframes slowZoom { from { transform: scale(1); } to { transform: scale(1.12); } }
+    /* Loader pulse + fade */
+.pulse-logo {
+  animation: pulse 1.2s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes pulse {
+  0%   { transform: scale(0.92); opacity: 0.65; filter: blur(0px); }
+  50%  { transform: scale(1.06); opacity: 1;    filter: blur(0px); }
+  100% { transform: scale(0.92); opacity: 0.65; filter: blur(0px); }
+}
+
+.loader-hide {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 450ms ease;
+}
+
+  </style>
+</head>
+<body class="bg-black text-white pt-20">
+  <!-- Loading Screen -->
+<div id="loader" class="fixed inset-0 z-[9999] flex items-center justify-center bg-black">
+  <div class="flex flex-col items-center text-white/90">
+    <div class="pulse-logo">
+      <svg aria-hidden="true" viewBox="0 0 64 64" class="w-24 h-24 md:w-28 md:h-28">
+        <path d="M14 18V8l6 8 7-10 7 10 7-10 7 10 6-8v10H14z" fill="currentColor" opacity="0.95"/>
+        <path d="M14 22h36v4H14z" fill="currentColor" opacity="0.55"/>
+        <path d="M14 54V26h12v12l12-12h14L38 41l16 13H40L26 43v11H14z" fill="currentColor"/>
+      </svg>
+    </div>
+    <div class="lux-font text-sm tracking-[0.45em] mt-5">KINGS</div>
+    <div class="text-[11px] tracking-[0.35em] text-gray-400 mt-2">LUXURY WEARABLES</div>
+  </div>
+</div>
+
+<main role="main">
+
+<header class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+    <div class="flex items-center gap-3 text-white">
+      <svg aria-hidden="true" viewBox="0 0 64 64" class="w-9 h-9"><path d="M14 18V8l6 8 7-10 7 10 7-10 7 10 6-8v10H14z" fill="currentColor" opacity="0.95"/><path d="M14 22h36v4H14z" fill="currentColor" opacity="0.55"/><path d="M14 54V26h12v12l12-12h14L38 41l16 13H40L26 43v11H14z" fill="currentColor"/></svg>
+      <div class="leading-tight">
+        <div class="lux-font text-sm tracking-[0.35em]">KINGS</div>
+        <div class="text-[11px] tracking-[0.25em] text-gray-300">LUXURY WEARABLES</div>
+      </div>
+    </div>
+    <nav class="hidden md:flex gap-8 text-sm text-gray-300">
+      <a href="#about" class="hover:text-white">About</a>
+      <a href="https://wa.me/233245036345?text=Hello%20KINGS%20LUXURY%20WEARABLES%2C%20I%20would%20like%20to%20make%20an%20enquiry." 
+  target="_blank" 
+  class="hover:text-white"
+>
+  Contact
+</a>
+
+    </nav>
+  </div>
+</header>
+
+<section class="min-h-screen relative flex items-center justify-center text-center px-6 overflow-hidden">
+  <div class="absolute inset-0 bg-cover bg-center hero-bg" aria-hidden="true" style="background-image:url('images/rado-watch.jpg');"></div>
+  <div class="absolute inset-0 bg-gradient-to-b from-black/90 via-black/60 to-black/95"></div>
+  <div class="absolute inset-0 shadow-[inset_0_0_220px_70px_rgba(0,0,0,0.92)]"></div>
+
+  <div class="relative max-w-4xl">
+    <h1 class="lux-font text-5xl md:text-7xl mb-6 tracking-[0.25em]">
+      KINGS LUXURY<br />
+      <span class="text-gray-300 text-3xl md:text-4xl tracking-[0.4em]">WEARABLES</span>
+    </h1>
+    <p class="text-gray-300 mb-10 max-w-xl mx-auto leading-relaxed">
+      Rule the room in silence. Royal-grade pieces for men who move with presence.
+    </p>
+    <a href="collection.html" class="inline-block border border-white px-10 py-4 text-xs tracking-[0.3em] hover:bg-white hover:text-black transition">
+      ENTER COLLECTION
+    </a>
+    <p class="mt-6 text-[11px] tracking-[0.22em] text-gray-400">WATCHES • RINGS • BRACELETS • CHAINS</p>
+  </div>
+</section>
+
+<section aria-labelledby="signature-collection" class="py-24 bg-neutral-950">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 id="signature-collection" class="lux-font text-3xl mb-12 text-center">Signature Collection</h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div class="bg-black rounded-2xl overflow-hidden group">
+        <div class="w-full h-72 flex items-center justify-center bg-neutral-900">
+          <img src="images/rado-watch.jpg" alt="Luxury Watches" loading="lazy" class="max-h-full max-w-full object-contain group-hover:scale-105 transition" />
+        </div>
+        <div class="p-6 text-center"><h3 class="lux-font text-lg">Watches</h3><p class="text-gray-500 text-xs mt-1 tracking-widest">PRECISION</p></div>
+      </div>
+
+      <div class="bg-black rounded-2xl overflow-hidden group">
+        <img src="images/necklace1.jpg" alt="Chains" loading="lazy" class="w-full h-72 object-cover group-hover:scale-105 transition" />
+        <div class="p-6 text-center"><h3 class="lux-font text-lg">Chains</h3><p class="text-gray-500 text-xs mt-1 tracking-widest">AUTHORITY</p></div>
+      </div>
+
+      <div class="bg-black rounded-2xl overflow-hidden group">
+        <img src="images/rings1.jpg" alt="Rings" loading="lazy" class="w-full h-72 object-cover group-hover:scale-105 transition" />
+        <div class="p-6 text-center"><h3 class="lux-font text-lg">Rings</h3><p class="text-gray-500 text-xs mt-1 tracking-widest">STATUS</p></div>
+      </div>
+
+      <div class="bg-black rounded-2xl overflow-hidden group">
+        <img src="images/bracelet1.jpg" alt="Bracelets" loading="lazy" class="w-full h-72 object-cover group-hover:scale-105 transition" />
+        <div class="p-6 text-center"><h3 class="lux-font text-lg">Bracelets</h3><p class="text-gray-500 text-xs mt-1 tracking-widest">CONTROL</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="py-24">
+  <div class="max-w-4xl mx-auto text-center px-6">
+
+    <!-- Original Heading -->
+    <h2 class="lux-font text-3xl mb-6">
+      THE STANDARD
+    </h2>
+
+    <!-- Original Brand Statement (RESTORED) -->
+    <p class="text-gray-400 leading-relaxed">
+      KINGS LUXURY WEARABLES curates pieces for men who lead — not loud, just undeniable.
+      Minimal design. Strong materials. A finish that looks expensive from any angle.
+    </p>
+
+    <!-- Divider -->
+    <div class="w-20 h-px bg-white/20 mx-auto my-10"></div>
+
+    <!-- Academic Credit -->
+    <p class="text-gray-400 leading-relaxed">
+      This website was designed and developed by
+      <span class="text-white">BTECH 4B GROUP FOUR (4)</span>
+      as Degital Marketing project work.
+      The focus was on creating a modern, premium e-commerce experience
+      with strong branding and intuitive user interaction.
+    </p>
+
+    <p class="text-gray-500 leading-relaxed mt-6 text-sm">
+      The project demonstrates front-end development skills, responsive layouts,
+      and a clean UI/UX approach using modern web technologies.
+    </p>
+
+  </div>
+</section>
+
+
+
+</main>
+<footer id="contact" class="bg-neutral-950 py-12">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <div class="flex items-center justify-center gap-3 mb-3 text-white/90">
+      <svg aria-hidden="true" viewBox="0 0 64 64" class="w-9 h-9"><path d="M14 18V8l6 8 7-10 7 10 7-10 7 10 6-8v10H14z" fill="currentColor" opacity="0.95"/><path d="M14 22h36v4H14z" fill="currentColor" opacity="0.55"/><path d="M14 54V26h12v12l12-12h14L38 41l16 13H40L26 43v11H14z" fill="currentColor"/></svg>
+      <h2 class="lux-font text-lg tracking-widest">KINGS LUXURY WEARABLES</h2>
+    </div>
+    <p class="text-gray-500 text-sm">© 2026 All Rights Reserved</p>
+  </div>
+</footer>
+<script>
+  // Show loader briefly, then fade into the page
+  window.addEventListener("load", () => {
+    const loader = document.getElementById("loader");
+    const MIN_TIME = 900; // ms (keeps it premium, not flashing)
+    const start = performance.now();
+
+    const done = () => {
+      loader.classList.add("loader-hide");
+      setTimeout(() => loader.remove(), 500);
+    };
+
+    const elapsed = performance.now() - start;
+    setTimeout(done, Math.max(0, MIN_TIME - elapsed));
+  });
+</script>
+
+</body>
+</html>
